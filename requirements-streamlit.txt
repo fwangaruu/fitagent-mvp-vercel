@@ -1,0 +1,5 @@
+# Only needed to run the legacy Streamlit UI (app/dashboard/dashboard.py).
+-r requirements.txt
+streamlit>=1.40,<2.0
+plotly>=5.20
+pandas>=2.1

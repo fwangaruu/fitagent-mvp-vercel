@@ -1,0 +1,13 @@
+tests/
+data/
+.venv/
+venv/
+*.db
+.env
+.env.*
+analyze_history.py
+sync_workouts.py
+test_connection.py
+app/dashboard/
+requirements-dev.txt
+requirements-streamlit.txt
